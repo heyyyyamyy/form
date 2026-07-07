@@ -1,20 +1,19 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Kiewit Job Application Form
 
-# Run and deploy your AI Studio app
+A modern, responsive job application form built with React, Tailwind CSS, and Vite.
 
-This contains everything you need to run your app locally.
+## Deploy
 
-View your app in AI Studio: https://ai.studio/apps/56109148-69bf-47a3-bb87-f7003742446f
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fnext.js%2Ftree%2Fcanary%2Fexamples%2Fhello-world)
 
-## Run Locally
+*Note: Update the repository-url parameter in the Deploy button link to point to your actual GitHub repository once pushed.*
 
-**Prerequisites:**  Node.js
+## Local Development
 
+```bash
+# Install dependencies
+npm install
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+# Start the development server
+npm run dev
+```
