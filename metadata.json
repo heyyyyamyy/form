@@ -1,0 +1,6 @@
+{
+  "name": "Kiewit Job Application Form",
+  "description": "Job application form for Kiewit Corporation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
